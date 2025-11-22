@@ -1,0 +1,80 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: lightgray;
+    margin: 0;
+    padding: 0;
+}
+
+h1, h2, p {
+    color: black;
+    text-align: center;
+}
+
+/* CLASE s1 y s2*/
+.s1, .s2{
+    display: flex; /* activa el Flexbox y facilita la organización y alineación de elementos dentro de un contenedor */
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 0px 30px; /*crea más espacio arriba y abajo (20px) que a los lados (10px), lo que ayuda a que el contenido no quede pegado a los bordes del contenedor .s1.*/
+}
+
+.s1 {
+    background-color: lightgreen;
+    height: 75vh; /*75%*/
+}
+
+.s2{
+    background-color: blue;
+}
+
+.sakamoto {
+    width: 200px;
+    display: none; /*En móvil no aparece en la imagen*/
+}
+
+/* los media queries nos permiten aplicar estilos especificos según el tamaño del dispositivo */
+
+/* TABLETS */
+/* Cuando se cumpla los parametros minimos y máximos se cumple lo que esta dentro de los corchetes */
+@media (min-width: 768px) and (max-width: 1024px) {
+    .s1, .s2{
+        height: 50vh;
+    }
+    body{
+        background-color: lightslategray;
+    }
+}
+
+/* LAPTOS O MANITORES GRANDES */
+@media (min-width: 1024px) {
+    .s1, .s2{
+        height: 100vh;
+    }
+
+    .s1{
+        flex-direction: row;
+    }
+
+    h1, h2, p {
+    text-align: start;
+    }
+
+    .main-text{ 
+        width: 50vh;
+        margin-right: 50px;
+    }
+    .sakamoto {
+    width: 400px;
+    display: block; /*aparece la imagen en Laptops*/
+    }
+}
+
+/* PANTALLA MINIMA 
+@media (min-width: 1281px) {
+}
+
+Hacer la parte móvil
+Usar unidades relativas
+
+*/

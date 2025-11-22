@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página HTML de Ejemplo</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+</head>
+<body>
+    <main class="container">
+        <section class="s1">
+            <div class="main-text">
+                <h1>Bienvenido a la Página HTML de Ejemplo</h1>
+                <p>Este es un párrafo de ejemplo para demostrar la estructura de un documento HTML.</p>
+            </div>
+            
+            <img class="sakamoto" src="Sakamoto.png" alt="Imagen de Taro Sakamoto">
+
+        </section>
+
+        <section class="s2">
+            <h2>Otra Sección</h2>
+            <p>Este es otro párrafo en una sección diferente.</p>
+        </section>
+
+        <section> <!-- Se configura la imagen según el dispositivo que sea -->
+            <img srcset="godzilla-400w.avif 400w, godzilla-600w.avif 600w, godzilla-800w.avif 800w, godzilla-1000w.avif 1000w, godzilla-1200w.avif 1200w"
+            sizes="(max-width: 400px) 400px, (max-width: 600px) 600px, (max-width: 800px) 800px, (max-width: 1000px) 1000px, (min-width: 1001px) 1200px"
+            src="godzilla.png"
+            alt=""
+            width="300"
+            />
+        </section>
+
+        <section>
+            <video width="600" autoplay loop muted> <!--autoplay loop: el video se reproduce continuamente-->
+              <source src="Dragon.mp4" type="video/mp4">  
+            </video>
+        </section>
+
+         <section class="h-screen bg-blue-400 flex justify-center items-center">
+            <h3 class="text-white text-4xl font-bold animate-spin">TAILWIND</h3>
+         </section>
+
+         <section class="h-screen bg-cyan-500 flex flex-col lg:flex-row">
+            <div class="h-50 bg-cyan-900 p-10 w-full">
+                <h3 class="text-white">TAILWIND</h3>
+            </div>
+            <div class="h-50 bg-cyan-300 p-20 w-full">
+                <h3 class="text-white">HOLA</h3>
+            </div>
+         </section>
+    </main>
+</body>
+</html>
